@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: theme('colors.border');
+  }
+  
+  body {
+    background-color: theme('colors.bg');
+    color: theme('colors.text');
+    font-family: system-ui, -apple-system, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-3 rounded-md font-semibold text-sm transition-all duration-200 hover:opacity-90 active:scale-95;
+  }
+  
+  .btn-secondary {
+    @apply border border-border text-text px-6 py-3 rounded-md font-semibold text-sm transition-all duration-200 hover:bg-surfaceHover active:scale-95;
+  }
+  
+  .card {
+    @apply bg-surface border border-border rounded-lg shadow-card;
+  }
+  
+  .game-cell {
+    @apply w-20 h-20 sm:w-24 sm:h-24 border-2 border-border bg-surface hover:bg-surfaceHover transition-all duration-200 flex items-center justify-center text-2xl sm:text-3xl font-bold cursor-pointer active:scale-95;
+  }
+  
+  .nft-piece {
+    @apply w-16 h-16 border-2 rounded-md flex items-center justify-center text-xl font-bold cursor-pointer transition-all duration-200 hover:scale-105 active:scale-95;
+  }
+}
